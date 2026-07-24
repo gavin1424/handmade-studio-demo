@@ -1,5 +1,4 @@
 User-agent: *
-Noindex: /
-Disallow:
+Allow: /
 
 Sitemap: https://gavin1424.github.io/handmade-studio-demo/sitemap.xml
